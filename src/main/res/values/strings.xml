@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Is It Chrue?</string>
+    <string name="app_version_label">Version 1.0</string>
+    <string name="app_tagline">Scan posts and images with live fact-checking before you share.</string>
+    <string name="welcome_intro">Point your camera at social media posts, news images, announcements, or shared messages to extract text via OCR and verify claims against credible sources.</string>
+    <string name="welcome_continue_guest">Continue as Guest</string>
+    <string name="welcome_skip">Skip</string>
+    <string name="welcome_privacy_note">Privacy reminder: Hide personal info like ID numbers, phone numbers, or account details before scanning.</string>
+
+    <string name="step_1_title">Scan the post</string>
+    <string name="step_1_desc">Capture a social media post or news image with your camera and review the extracted OCR text.</string>
+    <string name="step_2_title">AI investigates live sources</string>
+    <string name="step_2_desc">AI checks claims, entities, context, and evidence against credible web and fact-checking sources.</string>
+    <string name="step_3_title">Think before sharing</string>
+    <string name="step_3_desc">Review the verdict, evidence, AI confidence estimate, and verified source links before forwarding.</string>
+
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="scan_title">Scan a Post</string>
+    <string name="scan_subtitle">Capture a post with your camera, review OCR text, and fact-check.</string>
+    <string name="scan_dropzone_placeholder">Tap to open camera &amp; scan a post</string>
+    <string name="scan_image_button">SCAN POST</string>
+    <string name="scan_rescan_image">Retake</string>
+    <string name="scan_remove_image">Remove</string>
+    <string name="scan_extracting_ocr">Reading text from scanned image (OCR)…</string>
+    <string name="scan_review_ocr_heading">Review Extracted Text (OCR)</string>
+    <string name="scan_paste_text_instead">Paste Text Instead</string>
+    <string name="scan_paste_clipboard">Paste from Clipboard</string>
+    <string name="scan_text_label">Post or claim text</string>
+    <string name="scan_text_placeholder">Extracted OCR text appears here, or paste a post / announcement…</string>
+    <string name="scan_analyze_button">Start Fact-Check</string>
+    <string name="scan_analyzing">Searching credible sources &amp; analyzing evidence…</string>
+    <string name="scan_samples_heading">Try Sample Cases</string>
+    <string name="scan_sample_badge">Sample</string>
+    <string name="scan_privacy_reminder">Privacy tip: Keep personal numbers, bank accounts, or private details out of frame before scanning.</string>
+    <string name="scan_validation_empty">Please tap SCAN POST or enter message text before starting the fact-check.</string>
+    <string name="scan_retry">Retry Fact-Check</string>
+
+    <string name="result_title">Fact-Check Result</string>
+    <string name="result_disclaimer">AI confidence and verdicts are evidence-based estimates, not definitive proof. Always confirm critical news with official sources.</string>
+    <string name="result_score_explanation">Red Flag Score reflects observed warning signs; grammar mistakes alone are never treated as proof a post is fake.</string>
+    <string name="result_warning_signs_heading">Important Red Flags Found</string>
+    <string name="result_credible_sources_heading">Verified Sources</string>
+    <string name="result_supporting_evidence_heading">Supporting Evidence</string>
+    <string name="result_contradicting_evidence_heading">Contradicting Evidence &amp; Missing Context</string>
+    <string name="result_ai_analysis_heading">AI Analysis</string>
+    <string name="result_evidence_label">Observed in post:</string>
+    <string name="result_before_you_share">Before You Share</string>
+    <string name="result_recommended_action">Recommended Action</string>
+    <string name="result_warn_gc">Warn My GC</string>
+    <string name="result_save">Save Result</string>
+    <string name="result_saved">Saved</string>
+    <string name="result_scan_another">Scan Another Post</string>
+    <string name="result_no_warnings">No major red flags stood out in the post itself, though verifying with official sources is still smart.</string>
+
+    <string name="history_title">History</string>
+    <string name="history_empty_title">No saved scans yet</string>
+    <string name="history_empty_desc">Tap SCAN POST to capture a post or announcement, review the fact-check, and save it here for reference.</string>
+    <string name="history_empty_cta">Go to Scanner</string>
+    <string name="history_clear_all">Clear History</string>
+    <string name="history_clear_confirm_title">Clear all scan history?</string>
+    <string name="history_clear_confirm_body">This will permanently remove all saved scan results stored on your device.</string>
+    <string name="history_delete_item_desc">Delete saved scan</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear All</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_hint">Used for AI fact-check explanations and verification tips.</string>
+    <string name="settings_ai_status_title">Gemini AI Configuration</string>
+    <string name="settings_ai_status_ready">Gemini API is configured. Live fact-checking uses Gemini generateContent with on-device ML Kit OCR.</string>
+    <string name="settings_ai_status_unconfigured">Gemini API key is missing. Add your key in Settings or local.properties (GEMINI_API_KEY).</string>
+    <string name="settings_privacy_title">Privacy &amp; Safety</string>
+    <string name="settings_privacy_body">Your scan history and language settings are stored locally on your device using Room SQLite and DataStore. OCR runs on-device via ML Kit. Keep sensitive personal details out of frame before scanning images for AI fact-checking.</string>
+    <string name="settings_about_title">About Is It Chrue?</string>
+    <string name="settings_about_body">Is It Chrue? helps students, parents, and community members in Davao Oriental and across the Philippines scan posts, extract text via OCR, and verify claims against credible sources before sharing.</string>
+    <string name="settings_footer_note">Is It Chrue? v1.0. Uses on-device OCR and AI-assisted live source verification. Confidence levels are estimates, not proof.</string>
+    <string name="ai_not_configured_error">AI analysis is not configured yet. Please configure Gemini before using live scanning.</string>
+</resources>
